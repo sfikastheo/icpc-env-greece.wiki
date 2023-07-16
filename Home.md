@@ -2,9 +2,9 @@ Welcome to the icpc-env-greece wiki!
 
 Super simplified version
 necessary yaml:
-playbook:
--ansible-pull.yml
--compilers.yml
+playbook: \n
+-ansible-pull.yml \n
+-compilers.yml \n
 -devel_tools.yml
 -gui.yml
 -reverseproxy.yml
